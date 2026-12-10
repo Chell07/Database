@@ -154,5 +154,11 @@
     "checks": 1,
     "online": 1,
     "uptimePercent": 100
+  },
+  {
+    "date": "2026-12-11",
+    "checks": 1,
+    "online": 0,
+    "uptimePercent": 0
   }
 ]
